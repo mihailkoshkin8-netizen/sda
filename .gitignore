@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.log
+
+# live database and server cache - never commit accounts
+hosting/data/db.json
+hosting/data/*.broken-*
+hosting/data/vendor-three.min.js
+hosting272772/data/db.json
+hosting272772/data/vendor-three.min.js
+hosting272772/data/*.broken-*
+
+# local dev artifacts
+tools/gold_preview.png
+tools/gold_variants*.png
