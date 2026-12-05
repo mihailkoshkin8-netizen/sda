@@ -1,12 +1,13 @@
 {
-  "name": "golda-run",
+  "name": "golda-run-server",
   "version": "1.0.0",
   "private": true,
-  "description": "Голда Ран — клиент-приложение и игровой сервер",
+  "description": "Игровой сервер «Голда Ран»: профили, казино, эвенты, команды, OTA-обновления",
+  "main": "server.js",
   "scripts": {
-    "start": "node hosting/server.js",
-    "sync": "node tools/sync-hosting.js",
-    "admin": "node hosting/tools/admin.js"
+    "start": "node server.js",
+    "dev": "node server.js",
+    "admin": "node tools/admin.js"
   },
   "engines": {
     "node": ">=18"
